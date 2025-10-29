@@ -1,0 +1,20 @@
+{
+  "apiVersion": 3,
+  "name": "dmg/post-link",
+  "title": "DMG Post Link",
+  "category": "widgets",
+  "icon": "admin-links",
+  "description": "Pick a published post and insert a stylized Read More link.",
+  "textdomain": "dmg-post-link",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "postId": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "editorScript": "file:./build/index.js",
+  "style": "file:./build/style-index.css"
+}
